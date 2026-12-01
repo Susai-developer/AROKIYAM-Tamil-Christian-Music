@@ -2,40 +2,105 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Android phones only. The page is one screen high, so it never scrolls. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>AROKIYAM - Sign Up</title>
 <meta name="theme-color" content="#0b3fa8">
 <link rel="icon" type="image/png" href="assets/logo.png">
-<link rel="apple-touch-icon" href="assets/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/auth.css">
 </head>
-<body data-page="signup">
-<main class="auth">
-  <header class="auth-top">
-    <i class="note n1">♪</i><i class="note n2">♫</i>
-    <img src="assets/logo.png" alt="" class="mark">
-    <h1>AROKIYAM</h1><p>Tamil Christian Music</p>
-  </header>
-  <section class="sheet">
-    <h2>Create Account</h2><p class="sub">Join our music community</p>
-    <form id="signupForm" novalidate>
-      <div class="field"><label for="name" class="sr">Full Name</label><div class="box"><svg class="ic" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 6v2h18v-2c0-3.5-4-6-9-6z"/></svg><input id="name" name="name" type="text" placeholder="Full Name" autocomplete="name"></div><small class="err"></small></div>
-      <div class="field"><label for="email" class="sr">Email Address</label><div class="box"><svg class="ic" viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 5 7-5V7zm14 3L12 15 5 10v7h14z"/></svg><input id="email" name="email" type="email" placeholder="Email Address" autocomplete="email"></div><small class="err"></small></div>
-      <div class="field"><label for="password" class="sr">Password</label><div class="box"><svg class="ic" viewBox="0 0 24 24"><path d="M6 10V8a6 6 0 1 1 12 0v2h1v11H5V10zm2 0h8V8a4 4 0 1 0-8 0z"/></svg><input id="password" name="password" type="password" placeholder="Password" autocomplete="new-password"><button type="button" class="eye" aria-label="Show password"><svg viewBox="0 0 24 24"><path d="M12 5C6 5 2 12 2 12s4 7 10 7 10-7 10-7-4-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></button></div><small class="err"></small></div>
-      <div class="field"><label for="confirm" class="sr">Confirm Password</label><div class="box"><svg class="ic" viewBox="0 0 24 24"><path d="M6 10V8a6 6 0 1 1 12 0v2h1v11H5V10zm2 0h8V8a4 4 0 1 0-8 0z"/></svg><input id="confirm" name="confirm" type="password" placeholder="Confirm Password" autocomplete="new-password"><button type="button" class="eye" aria-label="Show password"><svg viewBox="0 0 24 24"><path d="M12 5C6 5 2 12 2 12s4 7 10 7 10-7 10-7-4-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></button></div><small class="err"></small></div>
-      <button class="primary" id="submitBtn" type="submit">Create Account</button>
-    </form>
-    <div class="or"><span>or</span></div>
-    <button type="button" class="social" data-soon="Google"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.6 3.9-5.5 3.9a6.1 6.1 0 1 1 0-12.2c1.9 0 3.2.8 3.9 1.5l2.7-2.6A9.9 9.9 0 0 0 12 2a10 10 0 1 0 0 20c5.8 0 9.6-4 9.6-9.8 0-.7-.1-1.2-.2-2z"/></svg>Continue with Google</button>
+<body data-page="signup" style="margin:0;padding:0;height:100vh;height:100dvh;overflow:hidden;background:linear-gradient(180deg,#0b3fa8,#061235 75%);color:#eaf2ff;font-family:system-ui,'Segoe UI',Roboto,'Noto Sans Tamil',sans-serif;-webkit-tap-highlight-color:transparent">
 
-    <p class="switch">Already have an account? <a href="login.html">Login</a></p>
+<main style="height:100%;max-width:440px;margin:0 auto;padding:max(10px,env(safe-area-inset-top,0px)) 22px max(10px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;overflow:hidden">
+
+  <header style="text-align:center;flex:none;margin-bottom:10px">
+    <img src="assets/logo.png" alt="AROKIYAM logo" style="width:clamp(44px,10.5vh,88px);height:auto;display:block;margin:0 auto;border-radius:22%;box-shadow:0 8px 30px rgba(34,211,238,.35)">
+    <h1 style="margin:2px 0 0;font-size:23px;letter-spacing:1px;color:#fff">AROKIYAM</h1>
+    <p style="margin:0;font-size:12.5px;color:#9db3dd">Tamil Christian Music</p>
+  </header>
+
+  <section style="flex:none">
+    <h2 style="margin:0;font-size:19px;text-align:center;color:#fff">Create Account</h2>
+    <p style="margin:2px 0 9px;font-size:13px;text-align:center;color:#9db3dd">Join our music community</p>
+
+    <form id="f" novalidate onsubmit="submitForm();return false">
+      <div style="display:flex;align-items:center;gap:10px;height:clamp(36px,6.6vh,46px);padding:0 14px;border-radius:12px;background:#fff;margin-bottom:clamp(5px,1.2vh,9px);"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8;flex:none"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-5 0-9 2.5-9 6v2h18v-2c0-3.5-4-6-9-6z"/></svg><input id="name" type="text" placeholder="Full Name" autocomplete="name" style="flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font-size:16px;color:#0a1d52;font-family:inherit;"></div><div style="display:flex;align-items:center;gap:10px;height:clamp(36px,6.6vh,46px);padding:0 14px;border-radius:12px;background:#fff;margin-bottom:clamp(5px,1.2vh,9px);"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8;flex:none"><path d="M3 5h18v14H3zm2 2v.5l7 5 7-5V7zm14 3L12 15 5 10v7h14z"/></svg><input id="email" type="email" placeholder="Email Address" autocomplete="email" style="flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font-size:16px;color:#0a1d52;font-family:inherit;"></div><div style="display:flex;align-items:center;gap:10px;height:clamp(36px,6.6vh,46px);padding:0 14px;border-radius:12px;background:#fff;margin-bottom:clamp(5px,1.2vh,9px);"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8;flex:none"><path d="M6 10V8a6 6 0 1 1 12 0v2h1v11H5V10zm2 0h8V8a4 4 0 1 0-8 0z"/></svg><input id="password" type="password" placeholder="Password" autocomplete="new-password" style="flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font-size:16px;color:#0a1d52;font-family:inherit;"><button type="button" aria-label="Show password" onclick="tg('password')" style="border:0;background:none;padding:4px;display:flex;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8"><path d="M12 5C6 5 2 12 2 12s4 7 10 7 10-7 10-7-4-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></button></div><div style="display:flex;align-items:center;gap:10px;height:clamp(36px,6.6vh,46px);padding:0 14px;border-radius:12px;background:#fff;margin-bottom:clamp(5px,1.2vh,9px);"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8;flex:none"><path d="M6 10V8a6 6 0 1 1 12 0v2h1v11H5V10zm2 0h8V8a4 4 0 1 0-8 0z"/></svg><input id="confirm" type="password" placeholder="Confirm Password" autocomplete="new-password" style="flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;font-size:16px;color:#0a1d52;font-family:inherit;"><button type="button" aria-label="Show password" onclick="tg('confirm')" style="border:0;background:none;padding:4px;display:flex;cursor:pointer"><svg viewBox="0 0 24 24" width="20" height="20" style="fill:#7a8db8"><path d="M12 5C6 5 2 12 2 12s4 7 10 7 10-7 10-7-4-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></button></div>
+      <!-- one fixed-height line for messages, so the page height never changes -->
+      <p id="msg" role="status" style="height:18px;margin:0 0 4px;font-size:12.5px;text-align:center;color:#fca5a5;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis"></p>
+      <button id="submitBtn" type="submit" style="width:100%;height:clamp(40px,6.8vh,48px);border:0;border-radius:12px;background:linear-gradient(90deg,#1769e6,#22d3ee);color:#fff;font-size:16px;font-weight:700;font-family:inherit;margin-top:2px;box-shadow:0 8px 20px rgba(23,105,230,.45)">Create Account</button>
+      
+    </form>
+
+    <div style="display:flex;align-items:center;gap:10px;margin:9px 0;color:#9db3dd;font-size:12px"><i style="flex:1;height:1px;background:rgba(255,255,255,.2)"></i>or<i style="flex:1;height:1px;background:rgba(255,255,255,.2)"></i></div>
+
+    <button type="button" onclick="openSheet('gs')" style="width:100%;height:clamp(38px,6.4vh,46px);border:0;border-radius:12px;background:#fff;color:#1f2a44;font-size:15px;font-weight:700;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:10px"><svg viewBox="0 0 24 24" width="20" height="20" style="flex:none"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.6 3.9-5.5 3.9a6.1 6.1 0 1 1 0-12.2c1.9 0 3.2.8 3.9 1.5l2.7-2.6A9.9 9.9 0 0 0 12 2a10 10 0 1 0 0 20c5.8 0 9.6-4 9.6-9.8 0-.7-.1-1.2-.2-2z"/></svg>Continue with Google</button>
+    <p style="margin:10px 0 0;text-align:center;font-size:13.5px;color:#cfe2ff">Already have an account? <a href="login.html" style="color:#22d3ee;font-weight:700;text-decoration:none">Login</a></p>
   </section>
 </main>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- ===== Google account chooser: shows the email IDs ===== -->
+<div id="gs" onclick="if(event.target===this)closeSheets()" style="position:fixed;left:0;right:0;top:0;bottom:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:50"><div style="width:100%;max-width:480px;background:#fff;color:#1f2a44;border-radius:20px 20px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-height:85%;overflow:hidden">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><svg viewBox="0 0 24 24" width="20" height="20" style="flex:none"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.3-1.6 3.9-5.5 3.9a6.1 6.1 0 1 1 0-12.2c1.9 0 3.2.8 3.9 1.5l2.7-2.6A9.9 9.9 0 0 0 12 2a10 10 0 1 0 0 20c5.8 0 9.6-4 9.6-9.8 0-.7-.1-1.2-.2-2z"/></svg><b style="font-size:17px">Choose an account</b></div>
+  <p style="font-size:13px;color:#5b6b8c;margin:0 0 8px">to continue to AROKIYAM</p>
+  <div id="gList" style="max-height:34vh;overflow:hidden"></div>
+  <div id="gNew" style="display:none;margin-top:6px">
+    <input id="gEmail" type="email" placeholder="Enter your Gmail address" autocomplete="email" style="width:100%;height:44px;border:1px solid #cfd8ee;border-radius:10px;padding:0 12px;font-size:16px;font-family:inherit;box-sizing:border-box">
+    <button type="button" onclick="addGoogle()" style="width:100%;height:clamp(40px,6.8vh,48px);border:0;border-radius:12px;background:linear-gradient(90deg,#1769e6,#22d3ee);color:#fff;font-size:16px;font-weight:700;font-family:inherit;margin-top:2px;box-shadow:0 8px 20px rgba(23,105,230,.45);margin-top:8px">Continue</button>
+  </div>
+  <button id="gAddBtn" type="button" onclick="showNew()" style="display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:10px 4px;font-family:inherit;font-size:15px;color:#1f2a44;font-weight:600;border-top:1px solid #e5eaf5;margin-top:4px"><span style="width:38px;height:38px;border-radius:50%;border:1px solid #cfd8ee;display:flex;align-items:center;justify-content:center;font-size:22px;color:#5b6b8c">+</span>Use another account</button>
+  <p id="gErr" style="color:#dc2626;font-size:12.5px;min-height:16px;margin:2px 0 0"></p>
+</div></div>
+
 
 <script src="js/auth.js"></script>
-<script src="js/auth-pages.js"></script>
+<script>
+function $(i){return document.getElementById(i)}
+function err(t,ok){var m=$('msg');m.textContent=t;m.style.color=ok?'#86efac':'#fca5a5'}
+function busy(on){var b=$('submitBtn');b.disabled=on;b.style.opacity=on?'.7':'1';b.textContent=on?'Please wait…':'Create Account'}
+function tg(id){var i=$(id);i.type=i.type==='password'?'text':'password'}
+function openSheet(id){closeSheets();$(id).style.display='flex';if(id==='gs')renderG()}
+function closeSheets(){$('gs').style.display='none';var f=$('fg');if(f)f.style.display='none'}
+
+async function submitForm(){
+  var A=window.ArokiyamAuth,n=$('name').value.trim(),em=$('email').value.trim(),pw=$('password').value,cf=$('confirm').value;
+  if(n.length<2)return err('Enter your full name.');
+  if(!A.validEmail(em))return err('Enter a valid email address.');
+  if(!A.validPassword(pw))return err('Use 8+ characters with a letter and a number.');
+  if(cf!==pw)return err('Passwords do not match.');
+  busy(true);try{await A.register(n,em,pw);location.replace('index.html')}catch(e){err(e.message);busy(false)}
+}
+
+/* ---- Google account chooser ----
+   A website cannot read the Google accounts of an Android phone. So this list shows the Gmail IDs
+   already used on THIS phone (saved in localStorage) plus "Use another account". */
+var GK='arokiyam_google_accounts';
+function gAccounts(){try{return JSON.parse(localStorage.getItem(GK))||[]}catch(e){return[]}}
+function esc(t){return String(t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function renderG(){
+  var l=gAccounts(),h='';
+  l.slice(0,4).forEach(function(a,i){
+    h+='<button type="button" onclick="pickG('+i+')" style="display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:8px 4px;text-align:left;font-family:inherit">'
+     +'<span style="width:38px;height:38px;border-radius:50%;background:#1769e6;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none">'+esc(a.name.charAt(0).toUpperCase())+'</span>'
+     +'<span style="min-width:0"><b style="display:block;font-size:14.5px;color:#1f2a44;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(a.name)+'</b><span style="display:block;font-size:13px;color:#5b6b8c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(a.email)+'</span></span></button>';
+  });
+  $('gList').innerHTML=h;
+  if(!l.length)showNew();else{$('gNew').style.display='none';$('gAddBtn').style.display='flex'}
+  $('gErr').textContent='';
+}
+function showNew(){$('gNew').style.display='block';$('gAddBtn').style.display='none';$('gEmail').focus()}
+function addGoogle(){
+  var em=$('gEmail').value.trim().toLowerCase();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){$('gErr').textContent='Enter a valid email address.';return}
+  var l=gAccounts().filter(function(a){return a.email!==em});
+  l.unshift({email:em,name:em.split('@')[0].replace(/[._]+/g,' ')});
+  localStorage.setItem(GK,JSON.stringify(l));loginG(l[0]);
+}
+function pickG(i){loginG(gAccounts()[i])}
+function loginG(a){
+  /* same session format as js/auth.js, so the player page accepts it */
+  localStorage.setItem('arokiyam_session',JSON.stringify({id:'g_'+a.email.replace(/[^a-z0-9]/g,'_'),name:a.name,email:a.email,at:Date.now()}));
+  location.replace('index.html');
+}
+if(window.ArokiyamAuth&&ArokiyamAuth.currentUser())location.replace('index.html');
+</script>
 </body>
 </html>
